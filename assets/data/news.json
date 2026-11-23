@@ -2,6 +2,17 @@
   "homeLimit": 5,
   "entries": [
     {
+      "id": "sc26-papers-published",
+      "date": "2026-11",
+      "category": "research",
+      "title": "Two of our papers published at SC26",
+      "description": "Our papers on silent-error detection for LLM inference (TRACE) and lossy compressed I/O on NVMe-SSDs (Z-SPDK) are now published in the SC26 proceedings. Publication links and BibTeX citations are available on the Publications page.",
+      "link": {
+        "url": "/publications/",
+        "label": "Read the papers"
+      }
+    },
+    {
       "id": "phd-proposal-exam",
       "date": "2026-09",
       "category": "academic",

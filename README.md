@@ -85,4 +85,6 @@ Rebuild both downloads with Python 3 and `pdflatex` (TeX Live, BasicTeX, or MacT
 python3 scripts/build_documents.py
 ```
 
-The script compiles in a temporary directory and replaces `assets/documents/Abdullah-Naveed-CV.pdf` and `assets/documents/Abdullah-Naveed-Resume.pdf` only after both documents compile. Render and visually review every page before committing the PDFs together with their source changes. The public SC26 titles link to their official conference records.
+The script compiles in a temporary directory and replaces `assets/documents/Abdullah-Naveed-CV.pdf` and `assets/documents/Abdullah-Naveed-Resume.pdf` only after both documents compile. Render and visually review every page before committing the PDFs together with their source changes.
+
+Both SC26 papers are published. Their titles and “Paper (IEEE)” links point to the IEEE Computer Society publication records linked by the official SC26 program. Downloadable BibTeX entries live in `assets/citations/`; keep their titles, author order, venue, and year consistent with the publication records. No unverified DOI or direct PDF URL is included. The November 2026 publication news is separate from the historical July acceptance announcement.
