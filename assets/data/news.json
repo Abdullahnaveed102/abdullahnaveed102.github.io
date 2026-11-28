@@ -2,6 +2,17 @@
   "homeLimit": 5,
   "entries": [
     {
+      "id": "flowsz-dcc27-accepted",
+      "date": "2026-11",
+      "category": "research",
+      "title": "FlowSZ accepted at DCC 2027",
+      "description": "Our paper, FlowSZ: A Scalable Streaming Architecture for Error-Bounded Scientific Compression, has been accepted at the Data Compression Conference (DCC 2027).",
+      "link": {
+        "url": "/publications/#flowsz",
+        "label": "View publication entry"
+      }
+    },
+    {
       "id": "sc26-papers-published",
       "date": "2026-11",
       "category": "research",

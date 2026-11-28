@@ -1,5 +1,5 @@
 % Public website resume. Based on the existing Jake Gutierrez / sb2nov style.
-% Keep unpublished manuscript names and results out of this file.
+% List confirmed accepted papers; keep under-review titles and unpublished results private.
 \documentclass[letterpaper,11pt]{article}
 \usepackage{latexsym}
 \usepackage[left=.5in,right=.5in,top=.58in,bottom=.42in]{geometry}
@@ -21,7 +21,7 @@
 \renewcommand{\section}[1]{\par\vspace{9pt}{\scshape\large #1\par}\vspace{2pt}\hrule\vspace{4pt}}
 \pdfgentounicode=1
 \hypersetup{pdftitle={Abdullah Naveed - Resume},pdfauthor={Abdullah Naveed}}
-\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeItem}[1]{\item{\small\ignorespaces#1\unskip\par}}
 \newcommand{\resumeSubheading}[4]{\item\textbf{#1}\hfill #2\\\textit{\small #3}\hfill\textit{\small #4}\par\vspace{-5pt}}
 \newcommand{\resumeEducationSubheading}[4]{\item\textbf{#1}\hfill #2\\\textit{\small #3}\hfill\textit{\small #4}\par}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
@@ -57,42 +57,44 @@
   \resumeSubheading{University of Florida}{Aug 2025 -- Present}{Graduate Research Assistant, Dependable Systems Lab}{Gainesville, FL}
   \vspace{2pt}
   \resumeItemListStart
-    \resumeItem{Developed \textbf{TRACE}, a runtime silent-error detector for LLM inference, achieving \textbf{95.3\% average detection coverage} across 15 LLMs and 3 datasets with \textbf{0.56\% runtime overhead}; published at SC26.}
-    \resumeItem{Characterize hardware-fault effects in LLM inference and adapted models; evaluate reliability and protection costs. Advised by \textbf{Prof. Guanpeng Li}.}
+    \resumeItem{Developed TRACE, a runtime silent-error detector for LLM inference, achieving 95.3\% average detection coverage across 15 LLMs and 3 datasets with 0.56\% runtime overhead; published at SC26.}
+    \resumeItem{Characterize hardware-fault effects in LLM inference and adapted models; evaluate reliability and protection costs. Advised by Prof. Guanpeng Li.}
   \resumeItemListEnd
   \vspace{4pt}
   \resumeSubheading{Argonne National Laboratory}{Jun 2025 -- Present}{Visiting Graduate Researcher}{Remote}
   \vspace{2pt}
   \resumeItemListStart
-    \resumeItem{Develop \textbf{scientific data compression and data systems} with Dr. Sheng Di and Prof. Guanpeng Li, addressing compression throughput, data fidelity, and data movement.}
-    \resumeItem{Design and evaluate \textbf{CPU, GPU, and FPGA acceleration} through parallel computing and hardware--software co-design.}
+    \resumeItem{Develop scientific data compression and data systems with Dr. Sheng Di and Prof. Guanpeng Li, addressing compression throughput, data fidelity, and data movement.}
+    \resumeItem{Design and evaluate CPU, GPU, and FPGA acceleration through parallel computing and hardware--software co-design.}
   \resumeItemListEnd
   \vspace{4pt}
   \resumeSubheading{University of Iowa}{Aug 2023 -- Aug 2025}{Graduate Research Assistant}{Iowa City, IA}
   \vspace{2pt}
   \resumeItemListStart
-    \resumeItem{Analyzed hardware-fault effects in scientific and HPC applications using \textbf{LLVM, fault injection, and experimental evaluation}; compared compiler and runtime error detection and reliability--performance trade-offs.}
+    \resumeItem{Analyzed hardware-fault effects in scientific and HPC applications using LLVM, fault injection, and experimental evaluation; compared compiler and runtime error detection and reliability--performance trade-offs.}
   \resumeItemListEnd
   \vspace{4pt}
   \resumeSubheading{Undergraduate Research Collaboration}{Aug 2022 -- May 2023}{LUMS $\cdot$ University of Arizona $\cdot$ SRI International}{}
   \vspace{2pt}
   \resumeItemListStart
-    \resumeItem{Developed a \textbf{Python and Docker benchmarking framework} for container debloaters, evaluating attack surface, vulnerabilities, image size, and correctness; \textbf{published at IEEE SecDev 2023}.}
+    \resumeItem{Developed a Python and Docker benchmarking framework for container debloaters, evaluating attack surface, vulnerabilities, image size, and correctness; published at IEEE SecDev 2023.}
   \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 \vspace{-8pt}
 \section{Technical Projects}
 \resumeItemListStart
-  \resumeItem{\textbf{Multimodal Fake News Classification} --- developed text--image classifiers with \textbf{BERT, CNN models, and multimodal fusion}; compared accuracy, precision, recall, and F1.}
-  \resumeItem{\textbf{LUMS Mobile App} --- built a cross-platform student application using \textbf{React Native, JavaScript, and Firebase} for deadline management, GPA tracking, communication, and real-time data.}
+  \resumeItem{\textbf{Multimodal Fake News Classification} --- developed text--image classifiers with BERT, CNN models, and multimodal fusion; compared accuracy, precision, recall, and F1.}
+  \resumeItem{\textbf{LUMS Mobile App} --- built a cross-platform student application using React Native, JavaScript, and Firebase for deadline management, GPA tracking, communication, and real-time data.}
+  \resumeItem{\textbf{Multi-Camera Computer Vision} --- built a real-time detection pipeline with Python, PyTorch, OpenCV, and YOLOv5 for mask detection, top-view projection, and crowd-density visualization.}
 \resumeItemListEnd
 
 \vspace{-8pt}
-\section{Publications}
+\section{Selected Publications}
 \resumeItemListStart
-  \resumeItem{\href{https://www.computer.org/csdl/proceedings-article/sc/2026/478900c037/2lkuAT4bZFm}{\textit{Low-Overhead Silent Error Detection for Large Language Model Inference at Scale}}. \textbf{SC26}, 2026.}
-  \resumeItem{\href{https://www.computer.org/csdl/proceedings-article/sc/2026/478900a643/2lkuzNkj56M}{\textit{Z-SPDK: Accelerating Lossy Compressed I/O on NVMe-SSDs}}. \textbf{SC26}, 2026.}
+  \resumeItem{\textit{FlowSZ: A Scalable Streaming Architecture for Error-Bounded Scientific Compression}. DCC, 2027. Accepted; to appear.}
+  \resumeItem{\href{https://www.computer.org/csdl/proceedings-article/sc/2026/478900c037/2lkuAT4bZFm}{\textit{Low-Overhead Silent Error Detection for Large Language Model Inference at Scale}}. SC26, 2026.}
+  \resumeItem{\href{https://www.computer.org/csdl/proceedings-article/sc/2026/478900a643/2lkuzNkj56M}{\textit{Z-SPDK: Accelerating Lossy Compressed I/O on NVMe-SSDs}}. SC26, 2026.}
   \resumeItem{\href{https://doi.org/10.1109/SecDev56634.2023.00023}{\textit{Evaluating Container Debloaters}}. IEEE SecDev, 2023.}
 \resumeItemListEnd
 
