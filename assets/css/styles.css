@@ -489,9 +489,8 @@ ul {
   object-fit: contain;
 }
 
-.publication-list .publication-entry--text-only {
-  display: block;
-  min-height: 0;
+.publication-list .entry-figure--architecture img {
+  padding-top: 24px;
 }
 
 .entry-badge {

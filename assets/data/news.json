@@ -13,6 +13,35 @@
       }
     },
     {
+      "id": "sc26-trace-presentation",
+      "date": "2026-11",
+      "category": "research",
+      "title": "Presented TRACE at SC26",
+      "description": "Presented our paper, Low-Overhead Silent Error Detection for Large Language Model Inference at Scale (TRACE), on November 19, 2026, at SC26 in Chicago.",
+      "link": {
+        "url": "https://sc26.conference-program.com/presentation/?id=pap435&sess=sess228",
+        "label": "View presentation details"
+      }
+    },
+    {
+      "id": "sc26-student-volunteer",
+      "date": "2026-11",
+      "category": "service",
+      "title": "Served as a student volunteer at SC26",
+      "description": "Served as a student volunteer at SC26 in Chicago during the November 15–20, 2026 conference week."
+    },
+    {
+      "id": "sc26-chicago",
+      "date": "2026-11",
+      "category": "travel",
+      "title": "Attended SC26 in Chicago (Nov 15–20)",
+      "description": "Attended SC26 in Chicago, Illinois, during the conference week of November 15–20, 2026.",
+      "link": {
+        "url": "https://sc26.supercomputing.org/",
+        "label": "SC26 conference"
+      }
+    },
+    {
       "id": "sc26-papers-published",
       "date": "2026-11",
       "category": "research",
