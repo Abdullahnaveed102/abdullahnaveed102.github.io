@@ -489,8 +489,9 @@ ul {
   object-fit: contain;
 }
 
-.publication-list .entry-figure--architecture img {
-  padding-top: 24px;
+.publication-list .publication-entry--text-only {
+  display: block;
+  min-height: 0;
 }
 
 .entry-badge {
@@ -553,6 +554,119 @@ ul {
   margin-inline: 0.4rem;
   color: #a0a0a0;
   content: "·";
+}
+
+html.citation-modal-open {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.citation-dialog {
+  width: min(48rem, calc(100% - 2rem));
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  background: var(--paper);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.22);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.citation-dialog::backdrop {
+  background: rgba(20, 29, 36, 0.55);
+}
+
+.citation-dialog__header,
+.citation-dialog__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.citation-dialog__header h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.35rem;
+}
+
+.citation-dialog button {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: 600 0.9rem/1.4 var(--sans);
+  cursor: pointer;
+}
+
+.citation-dialog__close {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.citation-dialog__close:hover {
+  background: var(--soft);
+}
+
+.citation-dialog__paper {
+  margin: 0.75rem 0 1rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.citation-dialog__text {
+  display: block;
+  width: 100%;
+  height: 19rem;
+  max-height: 45vh;
+  max-height: 45dvh;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--heading);
+  background: var(--soft);
+  font: 0.875rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+  overflow-wrap: anywhere;
+  resize: vertical;
+}
+
+.citation-dialog__actions {
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.citation-dialog__status {
+  flex: 1 1 12rem;
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.citation-dialog .citation-dialog__copy {
+  margin-left: auto;
+  border-color: var(--link);
+  color: #fff;
+  background: var(--link);
+}
+
+.citation-dialog__copy:hover:not(:disabled) {
+  background: var(--link-dark);
+}
+
+.citation-dialog button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.citation-dialog__error {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
 }
 
 .page-layout {
