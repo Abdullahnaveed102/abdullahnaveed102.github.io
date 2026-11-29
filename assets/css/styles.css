@@ -489,6 +489,10 @@ ul {
   object-fit: contain;
 }
 
+.publication-list .entry-figure--architecture img {
+  padding-top: 24px;
+}
+
 .entry-badge {
   position: absolute;
   z-index: 2;
