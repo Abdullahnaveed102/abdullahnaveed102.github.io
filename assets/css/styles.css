@@ -301,12 +301,6 @@ ul {
   font-size: 1rem;
 }
 
-.availability {
-  padding-left: 0.85rem;
-  border-left: 3px solid var(--link);
-  color: var(--heading);
-}
-
 .research-interests {
   margin-bottom: 0;
   padding-left: 1.2rem;
@@ -743,7 +737,7 @@ html.citation-modal-open {
 .experience-entry li,
 .experience-entry p,
 .research-item p,
-.availability,
+.page-content > p,
 .compact-entry p {
   text-wrap: pretty;
 }
