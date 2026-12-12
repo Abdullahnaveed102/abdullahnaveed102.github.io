@@ -2,6 +2,17 @@
   "homeLimit": 5,
   "entries": [
     {
+      "id": "remoz-isfpga27-accepted",
+      "date": "2026-12",
+      "category": "research",
+      "title": "ReMoZ accepted at ISFPGA 2027",
+      "description": "Our paper, ReMoZ: Composing Scientific Data Compressors from Reusable FPGA Modules, was accepted at the ACM/SIGDA International Symposium on Field-Programmable Gate Arrays.",
+      "link": {
+        "url": "/publications/#remoz",
+        "label": "View publication entry"
+      }
+    },
+    {
       "id": "flowsz-dcc27-accepted",
       "date": "2026-11",
       "category": "research",
