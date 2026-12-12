@@ -487,10 +487,7 @@ ul {
 .publication-list .entry-figure img {
   padding: 7px;
   object-fit: contain;
-}
-
-.publication-list .entry-figure--architecture img {
-  padding-top: 24px;
+  object-position: center;
 }
 
 .entry-badge {
@@ -509,6 +506,12 @@ ul {
   font-weight: 700;
   line-height: 1.35;
   text-align: center;
+}
+
+/* Anchor the badge on the border so the diagram can use the full card. */
+.publication-list .entry-badge {
+  top: 0;
+  transform: translateY(-50%);
 }
 
 .entry-copy {
