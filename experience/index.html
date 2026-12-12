@@ -6,7 +6,7 @@
     <meta name="description" content="Research, teaching, and professional service experience of Abdullah Naveed.">
     <meta name="theme-color" content="#ffffff">
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css?v=20261029-3">
+    <link rel="stylesheet" href="/assets/css/styles.css?v=20261212-profile">
     <title>Experience — Abdullah Naveed</title>
   </head>
   <body>
@@ -18,22 +18,73 @@
 
       <h2>Research</h2>
       <div class="experience-list">
-        <article class="experience-entry"><span class="entry-date">Aug 2025–Present</span><div><h2>University of Florida</h2><h3>Graduate Research Assistant · Dependable Systems Lab · Gainesville, Florida</h3><p>I develop methods for reliable AI and scientific computing, with a focus on large language model resilience and efficient error detection.</p><ul><li>Developed TRACE, a runtime silent-error detector achieving 95.3% average detection coverage across 15 LLMs and 3 datasets with 0.56% runtime overhead; published at SC26.</li><li>Advised by Prof. Guanpeng Li.</li></ul></div></article>
-        <article class="experience-entry"><span class="entry-date">Jun 2025–Present</span><div><h2>Argonne National Laboratory</h2><h3>Visiting Graduate Researcher · Remote</h3><p>I develop scientific data compression and data systems for efficient scientific computing.</p><ul><li>Design and evaluate CPU, GPU, and FPGA acceleration through parallel computing and hardware–software co-design.</li><li>Collaborate with Dr. Sheng Di and Prof. Guanpeng Li.</li></ul></div></article>
-        <article class="experience-entry"><span class="entry-date">Aug 2023–Aug 2025</span><div><h2>The University of Iowa</h2><h3>Graduate Research Assistant · Iowa City, Iowa</h3><p>I analyzed hardware-fault effects in scientific and high-performance computing applications.</p><ul><li>Evaluated compiler and runtime approaches to detecting silent errors.</li><li>Measured trade-offs between detection effectiveness and execution cost across scientific workloads.</li></ul></div></article>
-        <article class="experience-entry" id="undergraduate-research"><span class="entry-date">Aug 2022–May 2023</span><div><h2>Undergraduate research collaboration</h2><h3>LUMS · University of Arizona · SRI International</h3><p>I evaluated container debloating tools for attack-surface reduction, image size, and execution correctness. I collaborated with Prof. Fareed Zaffar, Prof. Sazzadur Rahaman, and Dr. Ashish Gehani across LUMS, the University of Arizona, and <a href="https://www.sri.com/about-us/" target="_blank" rel="noopener noreferrer">SRI International (formerly Stanford Research Institute)</a>.</p><p>Co-authored <a href="https://doi.org/10.1109/SecDev56634.2023.00023" target="_blank" rel="noopener noreferrer">Evaluating Container Debloaters</a>, published at IEEE SecDev 2023.</p></div></article>
+        <article class="experience-entry">
+          <span class="entry-date">Jun 2025–Present</span>
+          <div>
+            <h3>Argonne National Laboratory</h3>
+            <p class="experience-role">Visiting Graduate Researcher · Remote</p>
+            <ul>
+              <li>I develop lossless and error-bounded compression methods for simulation data and scientific images. I evaluate how compression affects data quality, storage, and transfer time.</li>
+              <li>I led two projects on FPGA acceleration with Sheng Di and Kazutomo Yoshii. I’m the first author of <a href="/publications/#remoz">ReMoZ</a> (accepted at ISFPGA 2027) and <a href="/publications/#flowsz">FlowSZ</a> (accepted at DCC 2027).</li>
+            </ul>
+          </div>
+        </article>
+        <article class="experience-entry">
+          <span class="entry-date">Aug 2025–Present</span>
+          <div>
+            <h3>University of Florida</h3>
+            <p class="experience-role">Graduate Research Assistant · Dependable Systems Lab</p>
+            <ul>
+              <li>I developed <a href="/publications/#trace">TRACE</a> to detect silent errors during large language model inference and <a href="https://sc26.conference-program.com/presentation/?id=pap435&amp;sess=sess228" target="_blank" rel="noopener noreferrer">presented the work at SC26</a> in Chicago.</li>
+              <li>With <a href="https://cclinus.github.io/" target="_blank" rel="noopener noreferrer">Prof. Guanpeng Li</a>, I study how hardware faults affect language models during training and inference. I also investigate the reliability of vision-language-action models in simulated robotics tasks.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="experience-entry">
+          <span class="entry-date">Aug 2023–Aug 2025</span>
+          <div>
+            <h3>The University of Iowa</h3>
+            <p class="experience-role">Graduate Research Assistant · Department of Computer Science</p>
+            <ul>
+              <li>I wrote LLVM compiler passes to insert checks into scientific software and used fault injection to trace how errors reached application outputs.</li>
+              <li>I compared how often compiler and runtime checks caught errors and measured the execution cost of each approach.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="experience-entry" id="undergraduate-research">
+          <span class="entry-date">Aug 2022–May 2023</span>
+          <div>
+            <h3>Lahore University of Management Sciences</h3>
+            <p class="experience-role">Undergraduate Researcher</p>
+            <p>I worked with researchers at the University of Arizona and <a href="https://www.sri.com/about-us/" target="_blank" rel="noopener noreferrer">SRI International</a> on <a href="/publications/#debloaters">Evaluating Container Debloaters</a> (IEEE SecDev 2023). I co-developed DebloatBench and BloatProfiler and tested whether three tools could reduce container size and system call exposure without changing application behavior.</p>
+          </div>
+        </article>
       </div>
 
       <h2>Teaching</h2>
       <div class="experience-list">
-        <article class="experience-entry"><span class="entry-date">Aug–Dec 2023</span><div><h2>The University of Iowa</h2><h3>Teaching Assistant · Database Systems</h3><p>Led labs and office hours while mentoring more than 30 students through database projects, query debugging, and relational schema design.</p></div></article>
-        <article class="experience-entry"><span class="entry-date">Aug–Dec 2022</span><div><h2>Lahore University of Management Sciences</h2><h3>Teaching Assistant · Computational Problem Solving</h3><p>Supported more than 100 students through tutorials, programming exercises, assignment feedback, and assessments during Fall 2022.</p></div></article>
+        <article class="experience-entry">
+          <span class="entry-date">Aug–Dec 2023</span>
+          <div>
+            <h3>The University of Iowa</h3>
+            <p class="experience-role">Teaching Assistant · Database Systems</p>
+            <p>I helped more than 30 students design relational schemas and debug MySQL queries during office hours.</p>
+          </div>
+        </article>
+        <article class="experience-entry">
+          <span class="entry-date">Aug–Dec 2022</span>
+          <div>
+            <h3>Lahore University of Management Sciences</h3>
+            <p class="experience-role">Teaching Assistant · Computational Problem Solving</p>
+            <p>I led tutorials on data structures and algorithms for more than 100 students, using worked examples to show how to translate algorithms into code.</p>
+          </div>
+        </article>
       </div>
 
       <h2>Professional service</h2>
       <ul>
-        <li>Co-reviewed conference submissions with my advisor for SC, IPDPS, DSN, ICS, AAAI, and HPDC.</li>
-        <li>Contribute to ProdeBench through implementation and experimental evaluation.</li>
+        <li>Assisted Prof. Guanpeng Li with reviews for SC, IPDPS, DSN, ICS, AAAI, and HPDC.</li>
+        <li>Served as a student volunteer at SC26 in Chicago in November 2026.</li>
       </ul>
     </main>
 

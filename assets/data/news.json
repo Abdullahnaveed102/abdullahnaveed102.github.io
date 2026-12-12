@@ -2,6 +2,13 @@
   "homeLimit": 5,
   "entries": [
     {
+      "id": "phd-dissertation-defense",
+      "date": "2026-12",
+      "category": "academic",
+      "title": "Defended my Ph.D. dissertation at the University of Florida",
+      "description": "On December 8, I presented “Reliable and Efficient Computing: From Error Propagation to Scientific Data Compression” to my doctoral committee. I expect to graduate in May 2027."
+    },
+    {
       "id": "remoz-isfpga27-accepted",
       "date": "2026-12",
       "category": "research",
@@ -36,6 +43,7 @@
     },
     {
       "id": "sc26-student-volunteer",
+      "archiveOnly": true,
       "date": "2026-11",
       "category": "service",
       "title": "Served as a student volunteer at SC26",
@@ -43,6 +51,7 @@
     },
     {
       "id": "sc26-chicago",
+      "archiveOnly": true,
       "date": "2026-11",
       "category": "travel",
       "title": "Attended SC26 in Chicago (Nov 15–20)",

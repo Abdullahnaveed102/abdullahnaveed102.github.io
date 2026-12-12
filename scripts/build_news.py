@@ -116,6 +116,8 @@ def validate_data(data):
         if not isinstance(entry.get("category"), str) or entry["category"] not in CATEGORIES:
             raise ValueError(f"Unknown category for {entry_id}")
         required_text(entry.get("title"), "title")
+        if "archiveOnly" in entry and not isinstance(entry["archiveOnly"], bool):
+            raise ValueError(f"archiveOnly must be a boolean for {entry_id}")
         if "description" in entry:
             required_text(entry["description"], "description")
         if "link" in entry:
@@ -149,10 +151,11 @@ def time_element(value):
 
 def render_home(data):
     validate_data(data)
-    if not data["entries"]:
+    recent = [entry for entry in data["entries"] if not entry.get("archiveOnly")]
+    if not recent:
         return '<p class="news-empty">Updates will be added here soon.</p>'
     lines = ['<ol class="news-preview">']
-    for entry in data["entries"][:data["homeLimit"]]:
+    for entry in recent[:data["homeLimit"]]:
         lines.extend([
             f'  <li class="news-preview-item news-category--{entry["category"]}" data-news-id="{entry["id"]}">',
             f'    {time_element(entry["date"])}',

@@ -59,6 +59,21 @@ class NewsTests(unittest.TestCase):
             with self.subTest(value=value), self.assertRaises(ValueError):
                 news.validate_date(value)
 
+    def test_archive_only_entries_do_not_take_homepage_slots(self):
+        data = deepcopy(self.data)
+        data["homeLimit"] = 1
+        first, second = data["entries"][:2]
+        first["archiveOnly"] = True
+        home = news.render_home(data)
+        self.assertNotIn(first["id"], home)
+        self.assertIn(second["id"], home)
+        self.assertIn(first["id"], news.render_archive(data))
+        data["entries"] = [first]
+        self.assertIn("news-empty", news.render_home(data))
+        first["archiveOnly"] = "false"
+        with self.assertRaisesRegex(ValueError, "archiveOnly"):
+            news.render_home(data)
+
     def test_home_limit_and_archive_completeness(self):
         home = news.render_home(self.data)
         archive = news.render_archive(self.data)

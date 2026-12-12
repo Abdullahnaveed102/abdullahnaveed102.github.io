@@ -11,7 +11,7 @@ A minimal, dependency-free academic portfolio designed for GitHub Pages.
 - `experience/` — research, teaching, and professional service history
 - `cv/` — combined CV and résumé page with an accessible HTML CV and downloadable PDFs
 - `assets/` — shared styles, JavaScript, images, and document files
-- `old-website/` — complete backup of the previous portfolio version
+- `old-website/` — backup of the previous portfolio version. The three legacy HTML entry points redirect visitors to the corresponding current pages and are marked noindex.
 
 The legacy `/education/` URL redirects to the education section on the homepage.
 The locally cloned reference repositories are ignored and are not part of the deployed website.
@@ -32,7 +32,7 @@ The site uses plain HTML, CSS, and a small amount of vanilla JavaScript. GitHub 
 
 Edit **`assets/data/news.json`**. This is the single source for both the homepage and the full timeline. Keep the source entries in newest-first order for the homepage. The full News page also sorts them newest-to-oldest. Entries with the same month keep their authored order: put later milestones above earlier ones, such as starting the UF Ph.D. above completing the Iowa master's degree and starting the Iowa TAship above joining Iowa. `homeLimit` controls how many appear on the homepage (currently 5; change it to 7 or 8 if preferred).
 
-Each entry needs a unique, stable `id`, a `date`, a `category`, and a short `title`. An optional `description` adds detail on the archive page; an optional `link` points to a publication, event, or post. Use plain text, not HTML, in titles/descriptions. The homepage links each headline to its full timeline entry.
+Each entry needs a unique, stable `id`, a `date`, a `category`, and a short `title`. An optional `description` adds detail on the archive page; an optional `link` points to a publication, event, or post. Use plain text, not HTML, in titles/descriptions. The homepage links each headline to its full timeline entry. Set the optional boolean `archiveOnly` to `true` to keep an event in the timeline and category filters while reserving the homepage slots for other highlights.
 
 Supported categories:
 
@@ -48,7 +48,7 @@ Dates accept `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Use only the precision you can 
 
 Conference date references: [SC26 dates](https://sc26.supercomputing.org/all-dates-deadlines/), [TRACE presentation schedule](https://sc26.conference-program.com/presentation/?id=pap435&sess=sess228), [SC26 technical paper notifications](https://sc26.supercomputing.org/program/papers/), [SC25](https://sc25.supercomputing.org/), and [SecDev 2023 schedule](https://secdev.ieee.org/2023/schedule/). The SecDev month records the conference milestone, not a separately verified online-publication date. SRI's official name is [SRI International](https://www.sri.com/about-us/), formerly Stanford Research Institute.
 
-The homepage keeps five recent entries and a compact research-focused reading order. Older/course projects remain on the Projects page. The Publications page's Current Research section describes manuscript-related research directions: LLM inference/adaptation reliability, compiler/runtime resilience, GPU compression, and FPGA hardware. It gives the problem and evaluation focus without unpublished titles, distinctive methods, results, or submission venues. The qualifying-exam news entry has been removed at the author's request.
+The five homepage updates highlight research and academic milestones. SC26 attendance and volunteering remain in the timeline. Current Research covers scientific data compression and data quality, language models, vision-language-action models, and silent errors in scientific computing. Keep ongoing work at the level of research questions, without submission titles, methods, results, or venues.
 
 Example shape (replace these illustrative values with a confirmed event):
 
@@ -77,7 +77,7 @@ Keep unpublished manuscript details, private documents, and unconfirmed events o
 
 ## Updating public document downloads
 
-The website's two-page CV and one-page technical résumé use public-safe LaTeX sources in `scripts/document_sources/`. These are separate from the private working CV and role-specific résumés. Keep their education, appointment, and teaching dates consistent with the HTML pages, and exclude unpublished manuscript names, distinctive methods, and private results.
+The site serves the current two-page academic CV and one-page research résumé. Update both PDFs and their public LaTeX sources in `scripts/document_sources/` together. Keep the public filenames stable. The résumé source contains only the research version. Check the HTML CV, experience, and project descriptions against both PDFs after updates.
 
 Rebuild both downloads with Python 3 and `pdflatex` (TeX Live, BasicTeX, or MacTeX):
 
@@ -93,6 +93,6 @@ The SecDev 2023 entry uses the same publication links: Paper (IEEE), PDF, Code, 
 
 ReMoZ (ISFPGA 2027) and FlowSZ (DCC 2027) are accepted and awaiting publication. Both use small, non-clickable thumbnails of Figure 1 in `assets/images/publications/`. The ReMoZ thumbnail uses the December 12 revision. Keep manuscripts, full-size diagrams, unpublished results, and provisional DOIs off the site. The homepage features these papers and both SC26 papers. The Publications page and web CV also include the IEEE SecDev 2023 paper.
 
-The downloadable documents retain their existing templates, with bold reserved for headings, institutions, project/publication titles, and skill-category labels. Body keywords and numerical results use regular weight. PDF links remain clickable but use black text without colored borders for printing. The résumé remains one page with three technical projects; the CV remains two pages with publication titles above authors. Render both PDFs after any edits to check entry spacing, page breaks, and footer clearance.
+The research résumé emphasizes research experience, publications, and technical skills. The academic CV also includes a conference talk, teaching, service, and three projects. Keep the newest accepted papers first on the website, with the published work below. The research résumé leads with the published SC26 paper on inference reliability.
 
 The BibTeX links on the homepage and Publications page open an accessible citation dialog with selectable text and a copy button. `assets/js/main.js` loads the existing `.bib` file so there is only one source for each citation. Close the dialog with its Close button, Escape, or the backdrop; focus returns to the original link. If clipboard access is unavailable, the text is selected for manual copying. Citation links still point to the underlying file when JavaScript or native dialog support is unavailable.

@@ -301,6 +301,12 @@ ul {
   font-size: 1rem;
 }
 
+.availability {
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--link);
+  color: var(--heading);
+}
+
 .research-interests {
   margin-bottom: 0;
   padding-left: 1.2rem;
@@ -697,8 +703,8 @@ html.citation-modal-open {
   margin-top: 2.8rem;
 }
 
-.experience-list {
-  border-top: 1px solid var(--line);
+.experience-list > :first-child {
+  padding-top: 0;
 }
 
 .experience-entry {
@@ -709,17 +715,9 @@ html.citation-modal-open {
   border-bottom: 1px solid var(--line);
 }
 
-.experience-entry h2 {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: 1.05rem;
-}
-
 .experience-entry h3 {
-  margin: 0.15rem 0 0.4rem;
-  color: #555;
-  font-size: 0.86rem;
+  margin: 0;
+  font-size: 1.05rem;
 }
 
 .experience-entry p,
@@ -728,8 +726,31 @@ html.citation-modal-open {
   font-size: 0.87rem;
 }
 
+.experience-entry .experience-role {
+  margin: 0.15rem 0 0.4rem;
+  color: #555;
+  font-weight: 600;
+}
+
 .experience-entry ul {
   padding-left: 1.1rem;
+}
+
+.experience-entry li + li {
+  margin-top: 0.3rem;
+}
+
+.experience-entry li,
+.experience-entry p,
+.research-item p,
+.availability,
+.compact-entry p {
+  text-wrap: pretty;
+}
+
+.entry-title,
+.cv-publication-list a {
+  text-wrap: balance;
 }
 
 .document-grid {
@@ -769,21 +790,8 @@ html.citation-modal-open {
   font-size: 0.82rem;
 }
 
-.cv-detail-heading {
-  margin: 2.25rem 0 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
-}
-
-.cv-detail-heading h2 {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: 1.32rem;
-}
-
-.cv-detail-heading p {
-  margin: 0.35rem 0 0;
+.document-card p {
+  margin: 0.2rem 0 0;
   color: var(--muted);
   font-size: 0.84rem;
 }
@@ -797,6 +805,20 @@ html.citation-modal-open {
   padding: 0.65rem 0 0.65rem 0.25rem;
   border-bottom: 1px solid #ededed;
   font-size: 0.86rem;
+}
+
+.cv-publication-list a {
+  font-size: 0.94rem;
+  font-weight: 650;
+}
+
+.cv-publication-list span,
+.cv-publication-list em {
+  display: block;
+}
+
+.cv-publication-list em {
+  color: #555;
 }
 
 .button {
@@ -818,6 +840,29 @@ html.citation-modal-open {
 
 .cv-section > h2 {
   margin-top: 2.25rem;
+}
+
+.cv-section .compact-entry {
+  align-items: start;
+}
+
+.cv-institution::before {
+  content: "· ";
+}
+
+@media (max-width: 760px) {
+  .cv-institution {
+    display: block;
+    margin-top: 0.12rem;
+    color: #555;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-wrap: balance;
+  }
+
+  .cv-institution::before {
+    content: none;
+  }
 }
 
 .cv-skill-row {
@@ -895,8 +940,9 @@ html.citation-modal-open {
 
   .site-nav {
     width: 100%;
-    overflow-x: auto;
-    gap: 1.25rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 0.6rem;
   }
 
   .site-nav a {
@@ -906,15 +952,15 @@ html.citation-modal-open {
 
   .home-layout {
     grid-template-columns: 1fr;
-    padding-top: 1.8rem;
-    gap: 2rem;
+    padding-top: 1.35rem;
+    gap: 1.5rem;
   }
 
   .author-profile {
     display: grid;
     grid-template-columns: 108px minmax(0, 1fr);
     align-items: start;
-    gap: 0.85rem 1.2rem;
+    gap: 0.45rem 1rem;
   }
 
   .author-photo {
@@ -935,10 +981,16 @@ html.citation-modal-open {
     margin: 0;
   }
 
+  .author-profile h2 {
+    margin-bottom: 0;
+  }
+
   .author-links {
-    display: flex;
+    display: grid;
     grid-column: 1 / -1;
-    flex-wrap: wrap;
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    margin-top: 0.4rem;
     gap: 0.35rem 1rem;
   }
 
@@ -958,6 +1010,21 @@ html.citation-modal-open {
 @media (max-width: 560px) {
   body {
     font-size: 15px;
+  }
+
+  .masthead {
+    padding: 0.6rem 0 0.35rem;
+  }
+
+  .site-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+  }
+
+  .site-nav a {
+    padding: 0.55rem 0;
+    font-size: 0.85rem;
   }
 
   .visual-entry {
@@ -992,6 +1059,29 @@ html.citation-modal-open {
 }
 
 @media (max-width: 430px) {
+  .author-profile {
+    grid-template-columns: 86px minmax(0, 1fr);
+  }
+
+  .author-photo {
+    width: 86px;
+    height: 86px;
+  }
+
+  .author-links {
+    justify-content: space-between;
+    column-gap: 0.4rem;
+  }
+
+  .section-heading {
+    flex-wrap: wrap;
+    row-gap: 0.25rem;
+  }
+
+  .document-actions .button {
+    padding-inline: 0.6rem;
+  }
+
   .visual-entry {
     grid-template-columns: 1fr;
   }
