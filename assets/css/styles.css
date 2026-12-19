@@ -289,6 +289,9 @@ ul {
 
 .page-content {
   min-width: 0;
+}
+
+.page-content > :not(.selected-publications) {
   max-width: var(--content-width);
 }
 
